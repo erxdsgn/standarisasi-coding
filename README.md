@@ -1,11 +1,11 @@
 # Standarisasi Coding — Tugas Pengujian & Integrasi
 
-## ��� Deskripsi
+## 📋 Deskripsi
 
 Project latihan penerapan standar pengujian (AAA, FIRST) dan integrasi kode
 (GitHub Actions CI) pada modul **User** dan **TodoList**.
 
-## ���️ Teknologi
+## 🛠️ Teknologi
 
 - Node.js v20
 - Jest (testing)
@@ -19,34 +19,34 @@ Project latihan penerapan standar pengujian (AAA, FIRST) dan integrasi kode
 - filterByStatus (all, active, completed)
 - getCount, clear
 
-## ��� Cara Menjalankan
+## 🚀 Cara Menjalankan
 
-\`\`\`bash
+```bash
 npm install
 npm test
 npm run test:coverage
 npm run lint
 npm run format:check
-\`\`\`
+```
 
-## ��� Coverage
+## 📊 Coverage
 
 ![coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)
 
-## ��� Struktur
+## 📁 Struktur
 
-\`\`\`text
-src/ → source code
-tests/ → unit test
-.github/ → CI workflow
-\`\`\`
+```text
+src/      → source code
+tests/    → unit test
+.github/  → CI workflow
+```
 
-## ��� Author
+## 👤 Author
 
-- Nama: ERIX AGUNG WIBOWO
+- Nama: Erix Agung Wibowo
 - NIM: E41251146
 
-## ��� Catatan
+## 📝 Catatan
 
 - Semua test mengikuti struktur AAA
 - Penamaan test: should [behavior] when [condition]
