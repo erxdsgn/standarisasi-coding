@@ -7,7 +7,7 @@
     "test:coverage": "jest --coverage",
     "lint": "eslint .",
     "format:check": "prettier --check .",
-    "coverage:check": "jest --coverage --coverageThreshold='{\"global\":{\"lines\":80,\"branches\":70}}'"
+    "coverage:check": "jest --coverage"
   },
   "devDependencies": {
     "jest": "^29.7.0",

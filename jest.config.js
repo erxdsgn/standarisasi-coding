@@ -1,9 +1,9 @@
 module.exports = {
-  testEnvironment: "node",
-  collectCoverageFrom: ["src/**/*.js"],
+  testEnvironment: 'node',
+  collectCoverageFrom: ['src/**/*.js'],
 
-  coverageDirectory: "coverage",
-  coverageReporters: ["text", "lcov", "clover"],
+  coverageDirectory: 'coverage',
+  coverageReporters: ['text', 'lcov', 'clover'],
   coverageThreshold: {
     global: {
       branches: 70,
